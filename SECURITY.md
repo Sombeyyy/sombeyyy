@@ -1,35 +1,18 @@
 # Security Policy
 
-## Supported Versions
+This repository only contains my GitHub profile, so there are no releases or supported versions.
 
-We actively support the latest released versions of our project. If you encounter a security issue, please make sure it
-affects a currently supported version.
+## Reporting a Vulnerability
 
-| Version | Supported |
-|---------|-----------|
-| Latest  | ✅         |
-| Older   | ❌         |
-
-## reporting a Vulnerability
-
-If you discover a security vulnerability, we kindly ask you to report it privately. Publicly disclosing a security issue
-can put others at risk and reduce the time available to provide a fix.
-
-To report a vulnerability, please send an email to:
+If you find a security issue here, such as a compromised link or accidentally published sensitive data, please report it
+privately instead of opening a public issue:
 
 **[security@sombeyyy.de](mailto:security@sombeyyy.de)**
 
-When reporting an issue, please include:
+Please include:
 
-- A detailed description of the vulnerability.
-- Steps to reproduce the issue, if possible.
-- Any relevant logs, screenshots, or code snippets.
+- A description of the issue and where you found it.
+- Steps to reproduce it, if applicable.
+- Any relevant screenshots or logs.
 
-We will acknowledge your report within **48 hours** and provide an estimated timeline for addressing the issue. Your
-efforts in making our project more secure are greatly appreciated!
-
-## Responsible Disclosure
-
-We encourage responsible disclosure and will work with you to ensure that any vulnerability is resolved in a timely and
-transparent manner. If you adhere to responsible disclosure practices, we will gladly acknowledge your contribution in
-our release notes or security updates.
+I will acknowledge your report within **48 hours**. Thank you for helping to keep things safe!
